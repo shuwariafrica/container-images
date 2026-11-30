@@ -6,12 +6,12 @@ variable "REGISTRY" {
 }
 
 variable "SBT_VERSION" {
-  default = "2.1.1"
+  default = "2.1.2"
 }
 
 # Must change with SBT_VERSION; the ci pins job fails a PR where the two disagree.
 variable "SBT_SHA256" {
-  default = "54f99416b027f201d881326075bf85f20680d8c3f2b09415584829e868b34999"
+  default = "e6e647d04c8308507080993b0f41bed7e6a2964a3fc3482feeb52514930a8c64"
 }
 
 # Mirror override; SBT_SHA256 is verified whatever the origin.
