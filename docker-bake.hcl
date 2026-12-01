@@ -33,7 +33,7 @@ variable "BASE_ALPINE" {
   default = "alpine:3.24@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf"
 }
 variable "BASE_ALPINE_EDGE" {
-  default = "alpine:edge@sha256:020dfcbaaf4cc1078bf2d9c7ba31a8466e334061dcd2f248001d68f79e52c000"
+  default = "alpine:edge@sha256:5c9dd563b5462089d9c14308a927db48ac6e6a57cfc1827021406f90817d7232"
 }
 variable "BASE_UBUNTU26" {
   default = "ubuntu:26.04@sha256:d66b366dac61b575bee2aef07e9c26e8070096fbe84a3d4d3eb0da069b5d76db"
