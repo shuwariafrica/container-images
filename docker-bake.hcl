@@ -30,7 +30,7 @@ variable "BASE_EL10" {
   default = "oraclelinux:10@sha256:f09fc6095d4c8ac0b68a68c4a45bb31b0a25a79a7b7081c78a6ba5c7bfb78f9d"
 }
 variable "BASE_ALPINE" {
-  default = "alpine:3.25@sha256:c0842bd71f735671dfed8716632d34c9774e108e836aaae37b7109f30ad238e1"
+  default = "alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc"
 }
 variable "BASE_ALPINE_EDGE" {
   default = "alpine:edge@sha256:2dea97a48e36f00d50cb2bb9dda99384da355affd1e2041e85dcf20321d9cc83"
@@ -45,7 +45,7 @@ variable "BASE_RAWHIDE" {
   default = "fedora:rawhide@sha256:78bb31de333664aa76c4bf54306791cd294c0bd4fbcfc4346e2286261de544c4"
 }
 variable "BASE_OPENSUSE" {
-  default = "opensuse/tumbleweed:latest@sha256:7ee264de3835841350e80f7b17eb8040d3f4344099a8f9b1e1d0a78a51c4fda5"
+  default = "opensuse/tumbleweed:latest@sha256:733d0aa60a8495a4e68c3e67dd0384a762d852b5a00812714dd1f187efed8dd4"
 }
 
 # The support matrix. CI derives its build matrix from `bake --print`, so a cell absent
