@@ -27,7 +27,7 @@ variable "ATTEST" {
 
 # The digest builds; the tag is informational. Tracked by .github/renovate.json.
 variable "BASE_EL10" {
-  default = "oraclelinux:10@sha256:7e4ed345e5f37d9d62dc0064de7d0a419251fd6e96ff7c01f22c8bfe1767bd84"
+  default = "oraclelinux:10@sha256:ef4d37bdc3b0e8ec5f3a567784ddae68a1183febbbe136070a2b96ef183dde95"
 }
 variable "BASE_ALPINE" {
   default = "alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc"
@@ -45,7 +45,7 @@ variable "BASE_RAWHIDE" {
   default = "fedora:rawhide@sha256:78bb31de333664aa76c4bf54306791cd294c0bd4fbcfc4346e2286261de544c4"
 }
 variable "BASE_OPENSUSE" {
-  default = "opensuse/tumbleweed:latest@sha256:e522cba9b668d79f53594b1699e3cba08f14f0f853e4a81f0a35ec73b5e341c3"
+  default = "opensuse/tumbleweed:latest@sha256:471579e0fbc8278ff0708863703a584caaa32bce988f4ade56df7609ef02dfb8"
 }
 
 # The support matrix. CI derives its build matrix from `bake --print`, so a cell absent
