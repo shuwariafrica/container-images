@@ -30,7 +30,7 @@ variable "BASE_EL10" {
   default = "oraclelinux:10@sha256:ef4d37bdc3b0e8ec5f3a567784ddae68a1183febbbe136070a2b96ef183dde95"
 }
 variable "BASE_ALPINE" {
-  default = "alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc"
+  default = "alpine:3.25@sha256:5cae533270ab7301a6d13ec3c452b0c9e5b5072dd042cd66a03b3d870b7ee0f1"
 }
 variable "BASE_ALPINE_EDGE" {
   default = "alpine:edge@sha256:2dea97a48e36f00d50cb2bb9dda99384da355affd1e2041e85dcf20321d9cc83"
