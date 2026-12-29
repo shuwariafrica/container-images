@@ -45,7 +45,7 @@ variable "BASE_RAWHIDE" {
   default = "fedora:rawhide@sha256:78bb31de333664aa76c4bf54306791cd294c0bd4fbcfc4346e2286261de544c4"
 }
 variable "BASE_OPENSUSE" {
-  default = "opensuse/tumbleweed:latest@sha256:cec25b279b1a25c6b37a24c61735278af1c52b045fcb71462382d3f3dedc834c"
+  default = "opensuse/tumbleweed:latest@sha256:e60c6a8a355441262817dc4bec5a1068ada8bb4f9d3de7ad75bd5c59e3c8ba90"
 }
 
 # The support matrix. CI derives its build matrix from `bake --print`, so a cell absent
